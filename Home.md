@@ -1,18 +1,28 @@
 # Support
 
 ## Les recettes
-### Trouver une recette
-Difficulté à trouver quelque chose de spécifique? Utilisez la loupe dans le menu du haut à la page d'accueil et entrez le titre recherché.
+### Liste des recettes
+Pour la page d’accueil de l’application, soit liste des recettes, on peut voir toutes les recettes disponibles sur l’application. On peut cliquer sur chacune d’entre elles pour voir leurs détails plus approfondis. Sur le menu en haut à droite, il est possible de cliquer sur la petite loupe pour effectuer une recherche, pour trouver une recette plus facilement par nom. Le crayon sert à créer une recette et la personne sert à accéder au profil.
 
-![image](https://user-images.githubusercontent.com/33763969/157545673-91d61356-4e0f-4dfa-9558-057c9882c7bf.png)
+![Liste de recettes](https://user-images.githubusercontent.com/49006747/160850877-6eec6020-7494-4818-8ca2-fd0e7e24bfd5.PNG)
 
 ### Créer une recette
-Après s'être connecté à l'application, cliquez sur le crayon en haut à droite pour accéder à la fenêtre de création de recettes.
+Dans la page de création de recette, il est possible de créer une recette en insérant : un nom, les ingrédients, les étapes, ainsi qu’une photo du cocktail si l’utilisateur le désire. 
 
-![image](https://user-images.githubusercontent.com/33763969/157545094-ff9e576b-a667-4f24-9628-6b7d5bb1e876.png)
+Pour inscrire un nom, il suffit tout simplement d’écrire dans la zone de texte tout en haut de la page. En ce qui concerne l’insertion d’ingrédient ainsi que l’insertion d’étapes, une petite icône de + est inscrit en haut à droite des boites d’insertions, ce qui permet d’ajouter un ingrédient ou une étape respectivement.
+
+Dans la boîte d’insertion d’ingrédients, il est possible de choisir l’ingrédient dans l’inventaire d’ingrédient de l’application via une liste déroulante, tandis que la boite d’insertion d’étapes, il est possible d’ajouter l’étape en l’écrivant manuellement dans la zone de texte désigné. 
+
+Pour la section Image, la même logique est utilisée, mais avec deux autres boutons. Le bouton de poubelle enlève l’Image de façons permanente de la recette, tandis que le bouton avec un X sert à réinitialiser l’image à l’image par défaut sur le server.
+
+En ce qui concerne l’insertion de tags, celle-ci fonctionne de la même façon que l’insertion d’étapes. Après avoir tout remplis, l’utilisateur peut sélectionner le bouton de confirmation et la recette sera donc insérée dans l’application.
+
+![Ajouter recette](https://user-images.githubusercontent.com/49006747/160852064-5cf3f37e-e956-46a1-be0e-4eec635412b9.PNG)
 
 ### Modifier une recette
-TODO
+La page de modification suis le même modèle que la page de création, il suffit de modifier les informations déjà présentes dans les espaces désignés.
+
+![Modifier recette](https://user-images.githubusercontent.com/49006747/160852738-914c43bb-8766-4aeb-9d5e-1719b1cca5ad.PNG)
 
 ### Supprimer une recette
 Dans la section profil, appuyez sur   ![image](https://user-images.githubusercontent.com/33763969/157546794-4fd4aace-165c-4984-81b1-bf30164a65ad.png) pendant 1-3 secondes. Une confirmation va apparaître.
