@@ -45,7 +45,7 @@ Dans la page d’accueil, il y a une icône utilisateur tout en haut à droite d
 ![image](https://user-images.githubusercontent.com/49006747/161278539-93f6422d-54ef-42dd-a971-7a2652d019aa.png)
 
 ### Accéder aux fonctions admin?
-Appuie sur ![image](https://user-images.githubusercontent.com/49006747/161279290-d901ff4c-acfe-442c-971b-24ace34c23b0.png). Après avoir sélectionner l'option, vous devez rentrer le mot de passe du compte admin pour pouvoir accéder à la fonctionnalité de la page. Suite à ça, cette page vous permettra de supprimer des ingrédient obsolètes dans l'inventaire de l'application. 
+Appuie sur ![image](https://user-images.githubusercontent.com/49006747/161280973-6a9c10a1-1e34-4f5c-ae99-8188f067d3be.png). Après avoir sélectionner l'option, vous devez rentrer le mot de passe du compte admin pour pouvoir accéder à la fonctionnalité de la page. Suite à ça, cette page vous permettra de supprimer des ingrédient obsolètes dans l'inventaire de l'application. 
 
 ### Il manque un ingrédient à la liste? 
 Appuie sur ![image](https://user-images.githubusercontent.com/33763969/157547941-f48d68f9-214a-4653-81b3-a6ea799054f9.png). Après avoir sélectionner l'option, entrer le nom de l'ingrédient et appuyer sur le bouton de confirmation. Suite à ça, l'ingrédient sera ajouter à l'inventaire de l'application.
@@ -54,10 +54,10 @@ Appuie sur ![image](https://user-images.githubusercontent.com/33763969/157547941
 Appuie sur ![image](https://user-images.githubusercontent.com/33763969/157546794-4fd4aace-165c-4984-81b1-bf30164a65ad.png). Après avoir sélectionner l'option, vous aurez accès à vos recettes que vous avez créés.
 
 ### Accéder à mes mention j'aime?
-Appuie sur ![image](https://user-images.githubusercontent.com/49006747/161280383-0ef7f11c-1941-4509-ad6f-61f6359441ba.png). Après avoir sélectionner l'option, vous aurez accès à votre liste des recettes que vous avez aimés.
+Appuie sur ![image](https://user-images.githubusercontent.com/49006747/161281010-23b38742-f236-44ec-9029-4c9e9c8a010e.png). Après avoir sélectionner l'option, vous aurez accès à votre liste des recettes que vous avez aimés.
 
 ### Comment me déconnecter?
-Appuie sur ![image](https://user-images.githubusercontent.com/49006747/161280623-f37f8e9c-075e-4a91-9bb6-df3212f5e442.png). Après avoir sélectionner l'option, vous serez déconnecté de votre compte utilisateur et renvoyé à la page de connection.
+Appuie sur ![image](https://user-images.githubusercontent.com/49006747/161281044-13e24493-1b87-4f60-9c24-be3601510eb4.png). Après avoir sélectionner l'option, vous serez déconnecté de votre compte utilisateur et renvoyé à la page de connection.
 
 
 
