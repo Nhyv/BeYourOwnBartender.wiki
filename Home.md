@@ -25,14 +25,20 @@ La page de modification suis le même modèle que la page de création, il suffi
 ![Modifier recette](https://user-images.githubusercontent.com/49006747/160852738-914c43bb-8766-4aeb-9d5e-1719b1cca5ad.PNG)
 
 ### Supprimer une recette
-Dans la section profil, appuyez sur   ![image](https://user-images.githubusercontent.com/33763969/157546794-4fd4aace-165c-4984-81b1-bf30164a65ad.png) pendant 1-3 secondes. Une confirmation va apparaître.
+Dans la section profil, appuyez sur   ![image](https://user-images.githubusercontent.com/33763969/157546794-4fd4aace-165c-4984-81b1-bf30164a65ad.png) pendant 1-3 secondes. Une confirmation va apparaître pour savoir si vous voulez vraiment supprimé la recette sélectionner. Suite à la confirmation, la recette sera supprimée.
 
 **Pour les administrateurs**
 
-Doit être fait à partir de la page principale. La démarche est la même.
+La démarche doit être fait à partir de la page principale, mais sinon elle reste la même.
 
 ## Les ingrédients
+
 ### Il manque un ingrédient à la liste? 
-Accède au profil et appuie sur ![image](https://user-images.githubusercontent.com/33763969/157547941-f48d68f9-214a-4653-81b3-a6ea799054f9.png)
+
+Accède au profil et appuie sur ![image](https://user-images.githubusercontent.com/33763969/157547941-f48d68f9-214a-4653-81b3-a6ea799054f9.png). Après avoir sélectionner l'option, entrer le nom de l'ingrédient et appuyer sur le bouton de confirmation. Suite à ça, l'ingrédient sera ajouter à l'inventaire de l'application.
+
+
+
+
 
 
