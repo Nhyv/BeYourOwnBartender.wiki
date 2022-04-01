@@ -9,7 +9,8 @@ Pour la page d’accueil de l’application, soit liste des recettes, on peut vo
 Lorsqu’on sélectionne une recette dans la page d’accueil, soit la liste de recettes, ça nous amène sur la page de consultation de la recette. Cette page contient toutes les informations concernant la recette en tant que tel. Les informations disponibles sur la page consistent en : Le nom du breuvage, le créateur de la recette, le nombre de personnes ayant aimé la recette, les tags de la recette, une photo du breuvage ainsi que les ingrédients. De plus, toutes les recettes contiennent une section commentaire où les utilisateurs peuvent laisser leurs impressions par rapport à celle-ci. Si l’utilisateur est admin, il peut supprimer tout commentaire présent dans la liste en tenant ce dernier enfoncé, sinon, il peut simplement supprimer les siens. Il est d’ailleurs possible d’aimer une recette en appuyant sur le bouton en haute à gauche de l’écran. 
 
  
-![image](https://user-images.githubusercontent.com/49006747/161277080-474f7804-b40c-4aba-a2e9-960fb8a8be2d.png)           ![image](https://user-images.githubusercontent.com/49006747/161277030-bdf81165-0d8a-4922-97ad-cc054db6330b.png)
+![image](https://user-images.githubusercontent.com/49006747/161277080-474f7804-b40c-4aba-a2e9-960fb8a8be2d.png)
+![image](https://user-images.githubusercontent.com/49006747/161277030-bdf81165-0d8a-4922-97ad-cc054db6330b.png)
 
 
 ### Créer une recette
