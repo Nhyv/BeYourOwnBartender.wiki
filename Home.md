@@ -1,12 +1,5 @@
 # Support
 
-## Profil
-### Accéder au profil de l'utilisateur
-Dans la page d’accueil, il y a une icône utilisateur tout en haut à droite de l’écran. Cette icône t’amène sur la page de paramètre. La page paramètre permet à l’utilisateur d’ajouter un ingrédient à la liste d’ingrédients de l’application, accéder aux recettes que ce dernier a créé, ainsi qu’accéder aux recettes que celui-ci a aimé. Il y aussi le bouton de déconnexion pour que l’utilisateur puisse se déconnecter de son compte. Si le compte est un compte admin, l’utilisateur à accès au panneau admin. Le panneau admin permet à l’utilisateur de supprimer les ingrédients étant considéré comme étant plus utile, il faut cependant insérer le mot de passe du compte admin une nouvelle fois pour pouvoir y accéder.
-
-![image](https://user-images.githubusercontent.com/49006747/161278476-78e07e24-1d5d-49d0-b8ba-31e999e0bec3.png)
-![image](https://user-images.githubusercontent.com/49006747/161278539-93f6422d-54ef-42dd-a971-7a2652d019aa.png)
-
 ## Les recettes
 ### Liste des recettes
 Pour la page d’accueil de l’application, soit liste des recettes, on peut voir toutes les recettes disponibles sur l’application. On peut cliquer sur chacune d’entre elles pour voir leurs détails plus approfondis. Sur le menu en haut à droite, il est possible de cliquer sur la petite loupe pour effectuer une recherche, pour trouver une recette plus facilement par nom. Le crayon sert à créer une recette et la personne sert à accéder au profil.
@@ -44,9 +37,32 @@ Dans la section profil, appuyez sur   ![image](https://user-images.githubusercon
 
 La démarche doit être fait à partir de la page principale, mais sinon elle reste la même.
 
-## Les ingrédients
+## Profil
+### Accéder au profil de l'utilisateur
+Dans la page d’accueil, il y a une icône utilisateur tout en haut à droite de l’écran. Cette icône t’amène sur la page de paramètre. La page paramètre permet à l’utilisateur d’ajouter un ingrédient à la liste d’ingrédients de l’application, accéder aux recettes que ce dernier a créé, ainsi qu’accéder aux recettes que celui-ci a aimé. Il y aussi le bouton de déconnexion pour que l’utilisateur puisse se déconnecter de son compte. Si le compte est un compte admin, l’utilisateur à accès au panneau admin. Le panneau admin permet à l’utilisateur de supprimer les ingrédients étant considéré comme étant plus utile, il faut cependant insérer le mot de passe du compte admin une nouvelle fois pour pouvoir y accéder.
+
+![image](https://user-images.githubusercontent.com/49006747/161278476-78e07e24-1d5d-49d0-b8ba-31e999e0bec3.png)
+![image](https://user-images.githubusercontent.com/49006747/161278539-93f6422d-54ef-42dd-a971-7a2652d019aa.png)
+
+### Accéder aux fonctions admin?
+Appuie sur ![image](https://user-images.githubusercontent.com/49006747/161279290-d901ff4c-acfe-442c-971b-24ace34c23b0.png). Après avoir sélectionner l'option, vous devez rentrer le mot de passe du compte admin pour pouvoir accéder à la fonctionnalité de la page. Suite à ça, cette page vous permettra de supprimer des ingrédient obsolètes dans l'inventaire de l'application. 
+
 ### Il manque un ingrédient à la liste? 
-Accède au profil et appuie sur ![image](https://user-images.githubusercontent.com/33763969/157547941-f48d68f9-214a-4653-81b3-a6ea799054f9.png). Après avoir sélectionner l'option, entrer le nom de l'ingrédient et appuyer sur le bouton de confirmation. Suite à ça, l'ingrédient sera ajouter à l'inventaire de l'application.
+Appuie sur ![image](https://user-images.githubusercontent.com/33763969/157547941-f48d68f9-214a-4653-81b3-a6ea799054f9.png). Après avoir sélectionner l'option, entrer le nom de l'ingrédient et appuyer sur le bouton de confirmation. Suite à ça, l'ingrédient sera ajouter à l'inventaire de l'application.
+
+### Accéder à mes recette? 
+Appuie sur ![image](https://user-images.githubusercontent.com/33763969/157546794-4fd4aace-165c-4984-81b1-bf30164a65ad.png). Après avoir sélectionner l'option, vous aurez accès à vos recettes que vous avez créés.
+
+### Accéder à mes mention j'aime?
+Appuie sur ![image](https://user-images.githubusercontent.com/49006747/161280383-0ef7f11c-1941-4509-ad6f-61f6359441ba.png). Après avoir sélectionner l'option, vous aurez accès à votre liste des recettes que vous avez aimés.
+
+### Comment me déconnecter?
+Appuie sur ![image](https://user-images.githubusercontent.com/49006747/161280623-f37f8e9c-075e-4a91-9bb6-df3212f5e442.png). Après avoir sélectionner l'option, vous serez déconnecté de votre compte utilisateur et renvoyé à la page de connection.
+
+
+
+
+
 
 
 
