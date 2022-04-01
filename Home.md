@@ -1,5 +1,11 @@
 # Support
 
+##Connexion
+Dès l’ouverture de l’application, on peut voir une fenêtre de connexion. Il est possible de créer votre propre compte pour vos tests dans la section « S’inscrire ». Pour se connecter à l'application, il suffit tout simplement de renter votre nom d'utilisateur ainsi que votre mot de passe dans l'espace désigné. Suite à ça, il suffit d'appuyer sur le bouton de connexion et vous serez dans l'application.
+
+![image](https://user-images.githubusercontent.com/49006747/161282050-9192f69f-7456-492a-b2ac-7b5b371cf992.png)
+
+
 ## Les recettes
 ### Liste des recettes
 Pour la page d’accueil de l’application, soit liste des recettes, on peut voir toutes les recettes disponibles sur l’application. On peut cliquer sur chacune d’entre elles pour voir leurs détails plus approfondis. Sur le menu en haut à droite, il est possible de cliquer sur la petite loupe pour effectuer une recherche, pour trouver une recette plus facilement par nom. Le crayon sert à créer une recette et la personne sert à accéder au profil.
