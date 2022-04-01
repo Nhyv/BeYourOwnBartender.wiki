@@ -1,7 +1,7 @@
 # Support
 
 ## Profil
-###Accéder au profil de l'utilisateur
+### Accéder au profil de l'utilisateur
 Dans la page d’accueil, il y a une icône utilisateur tout en haut à droite de l’écran. Cette icône t’amène sur la page de paramètre. La page paramètre permet à l’utilisateur d’ajouter un ingrédient à la liste d’ingrédients de l’application, accéder aux recettes que ce dernier a créé, ainsi qu’accéder aux recettes que celui-ci a aimé. Il y aussi le bouton de déconnexion pour que l’utilisateur puisse se déconnecter de son compte. Si le compte est un compte admin, l’utilisateur à accès au panneau admin. Le panneau admin permet à l’utilisateur de supprimer les ingrédients étant considéré comme étant plus utile, il faut cependant insérer le mot de passe du compte admin une nouvelle fois pour pouvoir y accéder.
 
 ![image](https://user-images.githubusercontent.com/49006747/161278476-78e07e24-1d5d-49d0-b8ba-31e999e0bec3.png)
